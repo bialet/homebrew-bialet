@@ -1,8 +1,8 @@
 class Bialet < Formula
   desc "Bialet is a full-stack web framework made to enhance HTML with a native integration to a persistent database"
   homepage "https://github.com/bialet/bialet"
-  url "https://github.com/bialet/bialet/archive/refs/tags/v1.2.29.tar.gz"
-  sha256 "8732d9a4f005b5bf85fa7fcb081525d8f79dea1d6be86b2fc36a7fc34aba9308"
+  url "https://github.com/bialet/bialet/archive/refs/tags/v1.2.30.tar.gz"
+  sha256 "a686b56df9753d88721ca3576582fecb18d01fa0ab6571ed7c5d52aaedc0f66c"
   license "MIT"
 
   depends_on "openssl@3"
